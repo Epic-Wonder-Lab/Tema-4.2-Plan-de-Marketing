@@ -6,7 +6,7 @@ Sala educativa 3D en una oficina, donde el alumnado aprende a convertir a un int
 
 | | |
 |---|---|
-| **Programa** | Emprendimiento, trimestre por confirmar |
+| **Programa** | Emprendimiento, segundo trimestre |
 | **Público** | Una sola escena. El cartel indica Kids (5-12 años) |
 | **Tecnología** | Unity 2021.3.21f1, publicado en Spatial |
 | **Estado** | Por confirmar. Último cambio antes de este README: abril de 2026 |
